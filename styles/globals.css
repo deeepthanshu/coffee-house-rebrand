@@ -1,0 +1,33 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global body */
+body {
+  @apply bg-white text-gray-900;
+}
+
+:root {
+  --bg: #FFFBE9;
+}
+
+html, body {
+  padding: 0;
+  margin: 0;
+  background: var(--bg);
+  color: #0b0f0e;
+  font-feature-settings: "ss01" on, "cv01" on;
+}
+
+/* Utilities */
+.container {
+  @apply max-w-6xl mx-auto px-4;
+}
+
+.btn-primary {
+  @apply bg-brand-green text-white px-5 py-3 rounded-2xl shadow-soft hover:opacity-90 transition;
+}
+
+.card {
+  @apply bg-white rounded-3xl shadow-soft p-6;
+}

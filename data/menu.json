@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Latte",
+    "price": 180,
+    "category": "Hot",
+    "desc": "Rich espresso with steamed milk.",
+    "image": "/drinks/latte.png"
+  },
+  {
+    "id": 2,
+    "name": "Cold Brew",
+    "price": 200,
+    "category": "Cold",
+    "desc": "Slow-steeped, super smooth.",
+    "image": "/drinks/coldbrew.png"
+  },
+  {
+    "id": 3,
+    "name": "Caramel Frapp\u00e9",
+    "price": 240,
+    "category": "Cold",
+    "desc": "Blended coffee with caramel.",
+    "image": "/drinks/frappe.png"
+  },
+  {
+    "id": 4,
+    "name": "Americano",
+    "price": 160,
+    "category": "Hot",
+    "desc": "Espresso with hot water.",
+    "image": "/drinks/americano.png"
+  },
+  {
+    "id": 5,
+    "name": "Croissant",
+    "price": 120,
+    "category": "Bakery",
+    "desc": "Butter flaky pastry.",
+    "image": "/bakery/croissant.png"
+  }
+]
